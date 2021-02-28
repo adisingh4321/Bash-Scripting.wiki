@@ -55,7 +55,9 @@
 
 * @ at sign --> separator single positional parameter
 
-
+## Terms and Definitions
+### Globbing
+* Using wildcards to get all the results that fit a certain pattern is precisely what we call globbing.
 
 
 
