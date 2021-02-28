@@ -1,6 +1,6 @@
 # %FORMAT_String	Description
-* %%`	       ` a literal %
-* %a`	        `locale’s abbreviated weekday name (e.g., Sun)
+* %%	        a literal %
+* %a	        locale’s abbreviated weekday name (e.g., Sun)
 * %A	        locale’s full weekday name (e.g., Sunday)
 * %b	        locale’s abbreviated month name (e.g., Jan)
 * %B	        locale’s full month name (e.g., January)
