@@ -2,6 +2,12 @@
 
 ## A quick walkthrough of Special Character in Bash Scripting
 
+* ### ^ carat/cap symbol 
+  to grep text starting with OR it indicate the begging of line 
+  In regular expressions, the carat symbol means **_"at beginning of line"_**; so, in order for a match to happen with your given example below, the 
+  word "processor" must be found at the beginning of a line.
+  `$grep -c ^processor /proc/cpuinfo`
+
 * - arithmetic Operation
 * = assign the value
 * < less than
@@ -28,7 +34,7 @@
 * % percentage --> used in arithmetic operation
 * $ Dollar --> call variable
 * Hash --> comment lines & count total items
-* ^ carat/cap symbol --> to grep text starting with OR it indicate the begging of line 
+
 * @ at sign --> separator single positional parameter
 
 
