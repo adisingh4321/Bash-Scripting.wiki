@@ -27,6 +27,24 @@
      $echo "To day Date is `date`"
 
 * {} curly braces --> to specify the statement
+  1. Use for sequence builder
+     `[user@localhost ~]$ echo {a..z..2}`
+     `a c e g i k m o q s u w y`
+  2. Way of generating parameter expansion
+      Parameter expansion involves what it says on the box: it takes the variable or expression within the braces and expands it to whatever it 
+      represents.
+     `$a="Too longgg"`
+     `$echo ${a%gg}`
+     _Breaking this down_
+     * ${...} tells the shell to expand whatever is inside it
+     * a is the variable you are working with
+     * % tells the shell you want to chop something off the end of the expanded variable (“Too longgg”) and gg is what you want to chop off.
+
+
+   
+  
+
+
 * [] square braces -- to in arithmetic operation, condition 
 * () parenthesis --> user to specify the variable
 * * star --> multiple character replacement
