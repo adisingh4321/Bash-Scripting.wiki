@@ -15,21 +15,21 @@
 
 * | pipe --> to pass the output of one command to another
 
-* ~ tilda Symbol --> home directory path
+* ~ tilde Symbol --> home directory path
 
 * revers quote --> To pass the command to the terminal
      $echo "To day Date is `date`"
 
-* {} curly braces --> to specyfy the statement
-* [] sqare braces -- to in arithmetic operation, condition 
-* () prenthers --> user to specify the variable
-* * star --> multiple charecter replacement
+* {} curly braces --> to specify the statement
+* [] square braces -- to in arithmetic operation, condition 
+* () parenthesis --> user to specify the variable
+* * star --> multiple character replacement
 * & AND --> and operator, background run the script
 * % percentage --> used in arithmetic operation
 * $ Dollar --> call variable
 * Hash --> comment lines & count total items
-* ^ caret/cap symbol --> to grep text starting with 
-* @ at sign --> seperator single positional parameter
+* ^ carat/cap symbol --> to grep text starting with OR it indicate the begging of line 
+* @ at sign --> separator single positional parameter
 
 
 
