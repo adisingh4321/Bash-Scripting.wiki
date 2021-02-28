@@ -45,7 +45,9 @@
   
 
 
-* [] square braces -- to in arithmetic operation, condition 
+### [] square braces -- to in arithmetic operation, condition
+  * Square brackets are used in globbing for sets of characters
+
 * () parenthesis --> user to specify the variable
 * * star --> multiple character replacement
 * & AND --> and operator, background run the script
@@ -58,6 +60,7 @@
 ## Terms and Definitions
 ### Globbing
 * Using wildcards to get all the results that fit a certain pattern is precisely what we call globbing.
+* globbing is for matching against existing files and directories
 
 
 
