@@ -26,7 +26,7 @@
 * revers quote --> To pass the command to the terminal
      $echo "To day Date is `date`"
 
-* {} curly braces --> to specify the statement
+* ## {} curly braces
   1. Use for sequence builder
      `[user@localhost ~]$ echo {a..z..2}`
      `a c e g i k m o q s u w y`
