@@ -3,6 +3,7 @@
 >while true
 >do
 >free -h
+>echo "=============="
 >sleep 2
 done
 
